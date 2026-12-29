@@ -1,0 +1,73 @@
+# ==========================================
+# Secrets, Credentials & Local Env
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.kdbx
+*credentials*
+*secret*
+!.gitignore
+
+# Cloud & Kubernetes local configs
+.aws/
+.kube/
+kubeconfig*
+gcloud-key*.json
+application_default_credentials.json
+
+# ==========================================
+# HCL / Terraform / Packer
+# ==========================================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# ==========================================
+# Script Outputs, Logs & Temp Files
+# ==========================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+out/
+tmp/
+output/
+
+# ==========================================
+# OS & Editor Noise
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+
+# Editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
