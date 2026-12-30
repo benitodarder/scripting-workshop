@@ -19,7 +19,7 @@ echo "Please check script is called within IAC project folder..."
 
 set +x
 terraform fmt
-terraform init  -backend-config=workspaces/$CONFIG/backend.tfvars -reconfigure "$@"
+terraform init  -backend-config=config/$CONFIG/backend.tfvars -reconfigure "$@"
 set +x
 
 echo "Script took: "$(($(date +%s%3N) - $T0))"ms."
